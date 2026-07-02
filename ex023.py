@@ -1,0 +1,17 @@
+#num=(input('digite um numero inteiro de 0 a 9999:'))
+#print ('esse número tem:{} números'.format(len(num)))
+#print ('com: {} milhas'.format(num[0]))
+#print ('centenas:{}'.format(num[1]))
+#print ('dezenas:{}'.format(num[2]))
+#print ('unidade:{}'.format(num[3]))
+
+import math
+num=int(input('digite um numero inteiro de 0 a 9999:'))
+n=(num//1000%10)
+n2=(num//100%10)
+n3=(num//10%10)
+n4=(num//1%10)
+print ('milhar:{}'.format(n))
+print ('centena:{}'.format(n2))
+print ('dezena:{}'.format(n3))
+print ('unidade:{}'.format(n4))

@@ -1,0 +1,15 @@
+print ('<<<<<<<conversor de metros>>>>>>>>')
+n1=float(input('medida em metros:'))
+n2=float(n1*(100))
+n3=float(n1*(1000))
+n4=float (n1/.10)
+n5= float(n1/10)
+n6=float(n1/100)
+print ('{:.0f} centimetros \n {:.0f} milimetros'.format(n2,n3) )
+print ('{:.0f} hectometro, \n{:.0f} decimetros, \n{:.0f} decametros '.format(n6,n4,n5))
+print ('<<<<<<<conversor de metros>>>>>>>>')
+
+n1=float(input('medida em metros:'))
+print ('{:.0f} centimetros \n {:.0f} milimetros'.format(n1*100,n1*1000) )
+print ('{:.0f} hectometro, \n{:.0f} decimetros, \n{:.0f} decametros '.format(n1/100,n1/.10,n1/10))
+

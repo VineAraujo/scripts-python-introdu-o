@@ -1,0 +1,5 @@
+print ('-----Aluguel de carros-----')
+d=int(input('Por quantos dias alugou o veículo?'))
+k=float(input('Quantos km rodou?'))
+t=(d*60)+(k*0.15)
+print ('O valor total a pagar é R${}'.format(t))
